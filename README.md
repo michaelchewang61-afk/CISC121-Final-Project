@@ -47,6 +47,8 @@ flowchart TD
 
 ## Demo
 
+[Try the live demo on Hugging Face](https://huggingface.co/spaces/FATE0313/cisc121-shuttle-ranking)
+
 Merge Sort comparing two stops.
 
 ![Comparing two stops](screenshots/compare-step.png)
